@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Контакты
+    </title>
+
+    <link rel="stylesheet"
+    href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="container nav">
+
+        <div class="logo">
+            EcoKG
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="index.html">
+                        Главная
+                    </a>
+                </li>
+
+                <li>
+                    <a href="animals.html">
+                        Животные
+                    </a>
+                </li>
+
+                <li>
+                    <a href="save.html">
+                        Как сохранить?
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        О проекте
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+                        Контакты
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<section class="contact-page">
+    <div class="container">
+
+        <h1 class="title">Контакты</h1>
+
+        <form action="https://formspree.io/f/xnjknbjy" method="POST" class="contact-form">
+
+            <input type="text" name="name" placeholder="Введите имя" required>
+
+            <input type="email" name="email" placeholder="Введите email" required>
+
+            <textarea name="message" placeholder="Введите сообщение" required></textarea>
+
+            <button type="submit" class="btn">Отправить</button>
+
+        </form>
+
+        <div id="toast">
+
+            Ваше сообщение отправлено
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 EcoKG
+    </p>
+
+</footer>
+
+<script>
+
+const form =
+document.getElementById("contactForm");
+
+const toast =
+document.getElementById("toast");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    toast.classList.add("show");
+
+    form.reset();
+
+    setTimeout(() => {
+
+        toast.classList.remove("show");
+
+    }, 3000);
+
+});
+
+</script>
+
+</body>
+</html>
